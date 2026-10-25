@@ -30,7 +30,7 @@ _CopyLoop:
   b.ne  _CopyLoop
 
 #ifndef PAYLOAD_BASE
-#define PAYLOAD_BASE 0xF0000000
+#define PAYLOAD_BASE 0xA0000000
 #endif
 
 #ifdef PAYLOAD_BASE

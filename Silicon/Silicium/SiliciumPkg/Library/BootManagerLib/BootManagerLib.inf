@@ -14,7 +14,7 @@
 
 [Sources]
   BootManager.c
-  XnuLoader.c
+  SapphireXnuBoot.c
   KeyCallback.c
 
 [Packages]
@@ -28,6 +28,7 @@
 [LibraryClasses]
   PcdLib
   DebugLib
+  ArmLib
   AcpiTableUpdateLib
   DeviceBootManagerLib
   UefiRuntimeServicesTableLib

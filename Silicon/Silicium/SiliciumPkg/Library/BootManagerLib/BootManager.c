@@ -27,7 +27,7 @@
 #include <Configuration/BootDevices.h>
 
 #include "BootManager.h"
-#include "XnuLoader.h"
+VOID EFIAPI SapphireXnuBoot (VOID);    /* SapphireXnuBoot.c */
 
 #define DP_NODE_LEN(Type)  { (UINT8)sizeof (Type), (UINT8)(sizeof (Type) >> 8) }
 
@@ -562,8 +562,8 @@ PlatformBootManagerPriorityBoot (IN OUT UINT16 **BootNext)
   // If XNU payload container was supplied by BootShim, boot XNU directly!
   XNU_PAYLOAD_HEADER *XnuHeader = (XNU_PAYLOAD_HEADER *)XNU_PAYLOAD_BASE;
   if (XnuHeader->Magic == XNU_PAYLOAD_MAGIC && XnuHeader->Size <= XNU_PAYLOAD_MAX_SIZE) {
-    DEBUG ((EFI_D_WARN, "[BDS] Found XNU payload at 0x%llx, launching XnuLoaderMain()...\n", (UINT64)XNU_PAYLOAD_BASE));
-    XnuLoaderMain ();
+    DEBUG ((EFI_D_WARN, "[BDS] Found XNU payload at 0x%llx, launching SapphireXnuBoot()...\n", (UINT64)XNU_PAYLOAD_BASE));
+    SapphireXnuBoot ();
   }
 
   // Get Boot Manager Flag
@@ -622,7 +622,7 @@ PlatformBootManagerUnableToBoot ()
   DeviceBootManagerUnableToBoot ();
 
   // If no other OS booted, attempt XNU loader
-  XnuLoaderMain ();
+  SapphireXnuBoot ();
 
   // Display No Boot OS Logo
   Status = DisplayBootGraphic (BG_NO_BOOT_OS);
@@ -656,4 +656,7 @@ PlatformBootManagerBdsEntry ()
 
   // Execute Secondary BDS Entry
   DeviceBootManagerBdsEntry ();
+
+  // sapphire: boot XNU now
+  SapphireXnuBoot ();
 }
