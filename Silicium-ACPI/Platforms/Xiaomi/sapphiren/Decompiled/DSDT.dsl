@@ -1693,6 +1693,17 @@ DefinitionBlock ("", "DSDT", 2, "QCOMM ", "SM6225 ", 0x00000003)
                 }
             }
         }
+        Device (GPU0)
+        {
+            Name (_HID, "TPZG0610")
+            Name (_UID, Zero)
+            Name (_CCA, Zero)
+            Name (_CRS, ResourceTemplate ()
+            {
+                Memory32Fixed (ReadWrite, 0x05900000, 0x00090000, )
+                Interrupt (ResourceConsumer, Level, ActiveHigh, Exclusive, ,, ) { 0x000000D1 }
+            })
+            Name (_STA, 0x0F)
+        }
     }
 }
-

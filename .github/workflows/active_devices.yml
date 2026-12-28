@@ -1,7 +1,7 @@
 name: Build UEFI for active devices
 on:
   push:
-    branches: ["main", "port/sapphiren"]
+    branches: ["main", "port/sapphiren", "test/sapphiren-gpu0"]
   workflow_dispatch:
   pull_request:
     types: [opened, reopened]
