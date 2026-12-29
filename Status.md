@@ -4986,7 +4986,7 @@
 
 | Feature              | Description                       | State |
 |:---------------------|:----------------------------------|:-----:|
-| Internal Storage     |                                   | ❔    |
+| Internal Storage     |                                   | ✅    |
 | Side Buttons         |                                   | ❔    |
 | Proximity Sensor     |                                   | ❔    |
 | Light Sensor         |                                   | ❔    |
@@ -5002,16 +5002,16 @@
 | USB Power Delivery   |                                   | ❔    |
 | Charging             |                                   | ❔    |
 | WLAN                 | USB modem from phone (rndis/wwan) | ⚠️    |
-| CPU                  |                                   | ❔    |
+| CPU                  |                                   | ✅    |
 | Touchscreen          |                                   | ❔    |
 | Bluetooth            |                                   | ❔    |
 | GPS                  |                                   | ❔    |
 | Speakers             |                                   | ❔    |
 | Microphone           |                                   | ❔    |
-| GPU                  |                                   | ❔    |
+| GPU                  | CPU Rendering Only                | ❌    |
 | Camera               |                                   | ❔    |
 | Mobile Data          |                                   | ❔    |
-| Display              |                                   | ❔    |
+| Display              | Arch Linux terminal tested only   | ✅    |
 | Vibration            |                                   | ❔    |
 
 </td></tr>
