@@ -4969,7 +4969,7 @@
 | WLAN                 | TopazWifi                    | ✅    |
 | CPU                  |                              | ✅    |
 | Touchscreen          | TopazTouch                   | ✅    |
-| Bluetooth            | FW load tested, no HCI/radio | ⚠️    |
+| Bluetooth            | A2DP stereo, HID, autostart (SapphireBt 0.13) | ✅    |
 | GPS                  |                              | ❌    |
 | Speakers             | Stereo (SapphireSpeaker 0.7) | ✅    |
 | Microphone           |                              | ❌    |
