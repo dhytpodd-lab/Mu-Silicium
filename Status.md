@@ -4929,16 +4929,16 @@
 
 | Feature            | Description       | State |
 |:-------------------|:------------------|:-----:|
-| Display            | SimpleFB          | ?    |
-| Internal Storage   | UFS               | ?    |
-| Side Buttons       |                   | ?    |
-| USB Host Mode      |                   | ?    |
-| USB Device Mode    |                   | ?    |
-| USB Power Delivery |                   | ?    |
-| Mass Storage       | Needs Device Mode | ?    |
-| SD Card            |                   | ?    |
-| Windows Boot       |                   | ?    |
-| Linux Boot         |                   | ?    |
+| Display            | SimpleFB          | ✅    |
+| Internal Storage   | UFS               | ✅    |
+| Side Buttons       |                   | ✅    |
+| USB Host Mode      |                   | ❌    |
+| USB Device Mode    |                   | ❌    |
+| USB Power Delivery |                   | ❌    |
+| Mass Storage       | Needs Device Mode | ❌    |
+| SD Card            |                   | ❌    |
+| Windows Boot       |                   | ✅    |
+| Linux Boot         |                   | ✅    |
 
 ### OS Status
 
@@ -4951,33 +4951,33 @@
 
 | Feature              | Description                  | State |
 |:---------------------|:-----------------------------|:-----:|
-| Internal Storage     | UFS                          | ?    |
-| Side Buttons         |                              | ?    |
-| Proximity Sensor     |                              | ?    |
-| Light Sensor         |                              | ?    |
-| Accelerometer Sensor |                              | ?    |
-| Compass Sensor       |                              | ?    |
-| Gyroscope Sensor     |                              | ?    |
-| Fingerprint Sensor   |                              | ?    |
-| NFC Sensor           |                              | ?    |
-| Temperature Sensor   |                              | ?    |
-| Battery              | SapphireQG, icon issue       | ??    |
-| USB Host Mode        |                              | ?    |
-| USB Device Mode      |                              | ?    |
-| USB Power Delivery   |                              | ?    |
-| Charging             | Unstable after USB replug    | ??    |
-| WLAN                 | TopazWifi                    | ?    |
-| CPU                  |                              | ?    |
-| Touchscreen          | TopazTouch                   | ?    |
-| Bluetooth            | FW load tested, no HCI/radio | ??    |
-| GPS                  |                              | ?    |
-| Speakers             | FS1815 amp probe only        | ??    |
-| Microphone           |                              | ?    |
-| GPU                  | No acceleration              | ?    |
-| Camera               |                              | ?    |
-| Mobile Data          | Modem staged, not tested     | ?    |
-| Display              |                              | ?    |
-| Vibration            |                              | ?    |
+| Internal Storage     | UFS                          | ✅    |
+| Side Buttons         |                              | ✅    |
+| Proximity Sensor     |                              | ❌    |
+| Light Sensor         |                              | ❌    |
+| Accelerometer Sensor |                              | ❌    |
+| Compass Sensor       |                              | ❌    |
+| Gyroscope Sensor     |                              | ❌    |
+| Fingerprint Sensor   |                              | ❌    |
+| NFC Sensor           |                              | ❌    |
+| Temperature Sensor   |                              | ❌    |
+| Battery              | SapphireQG, icon issue       | ⚠️    |
+| USB Host Mode        |                              | ❌    |
+| USB Device Mode      |                              | ❌    |
+| USB Power Delivery   |                              | ❌    |
+| Charging             | Unstable after USB replug    | ⚠️    |
+| WLAN                 | TopazWifi                    | ✅    |
+| CPU                  |                              | ✅    |
+| Touchscreen          | TopazTouch                   | ✅    |
+| Bluetooth            | FW load tested, no HCI/radio | ⚠️    |
+| GPS                  |                              | ❌    |
+| Speakers             | FS1815 amp probe only        | ⚠️    |
+| Microphone           |                              | ❌    |
+| GPU                  | No acceleration              | ❌    |
+| Camera               |                              | ❌    |
+| Mobile Data          | Modem staged, not tested     | ❌    |
+| Display              |                              | ✅    |
+| Vibration            |                              | ❌    |
 
 </td><td>
 
@@ -4986,33 +4986,33 @@
 
 | Feature              | Description                       | State |
 |:---------------------|:----------------------------------|:-----:|
-| Internal Storage     |                                   | ?    |
-| Side Buttons         |                                   | ?    |
-| Proximity Sensor     |                                   | ?    |
-| Light Sensor         |                                   | ?    |
-| Accelerometer Sensor |                                   | ?    |
-| Compass Sensor       |                                   | ?    |
-| Gyroscope Sensor     |                                   | ?    |
-| Fingerprint Sensor   |                                   | ?    |
-| NFC Sensor           |                                   | ?    |
-| Temperature Sensor   |                                   | ?    |
-| Battery              |                                   | ?    |
-| USB Host Mode        |                                   | ?    |
-| USB Device Mode      |                                   | ?    |
-| USB Power Delivery   |                                   | ?    |
-| Charging             |                                   | ?    |
-| WLAN                 | USB modem from phone (rndis/wwan) | ??    |
-| CPU                  |                                   | ?    |
-| Touchscreen          |                                   | ?    |
-| Bluetooth            |                                   | ?    |
-| GPS                  |                                   | ?    |
-| Speakers             |                                   | ?    |
-| Microphone           |                                   | ?    |
-| GPU                  |                                   | ?    |
-| Camera               |                                   | ?    |
-| Mobile Data          |                                   | ?    |
-| Display              |                                   | ?    |
-| Vibration            |                                   | ?    |
+| Internal Storage     |                                   | ❔    |
+| Side Buttons         |                                   | ❔    |
+| Proximity Sensor     |                                   | ❔    |
+| Light Sensor         |                                   | ❔    |
+| Accelerometer Sensor |                                   | ❔    |
+| Compass Sensor       |                                   | ❔    |
+| Gyroscope Sensor     |                                   | ❔    |
+| Fingerprint Sensor   |                                   | ❔    |
+| NFC Sensor           |                                   | ❔    |
+| Temperature Sensor   |                                   | ❔    |
+| Battery              |                                   | ❔    |
+| USB Host Mode        |                                   | ❔    |
+| USB Device Mode      |                                   | ❔    |
+| USB Power Delivery   |                                   | ❔    |
+| Charging             |                                   | ❔    |
+| WLAN                 | USB modem from phone (rndis/wwan) | ⚠️    |
+| CPU                  |                                   | ❔    |
+| Touchscreen          |                                   | ❔    |
+| Bluetooth            |                                   | ❔    |
+| GPS                  |                                   | ❔    |
+| Speakers             |                                   | ❔    |
+| Microphone           |                                   | ❔    |
+| GPU                  |                                   | ❔    |
+| Camera               |                                   | ❔    |
+| Mobile Data          |                                   | ❔    |
+| Display              |                                   | ❔    |
+| Vibration            |                                   | ❔    |
 
 </td></tr>
 </table>
