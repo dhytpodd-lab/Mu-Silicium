@@ -4971,7 +4971,7 @@
 | Touchscreen          | TopazTouch                   | ✅    |
 | Bluetooth            | FW load tested, no HCI/radio | ⚠️    |
 | GPS                  |                              | ❌    |
-| Speakers             | FS1815 amp probe only        | ⚠️    |
+| Speakers             | Stereo (SapphireSpeaker 0.7) | ✅    |
 | Microphone           |                              | ❌    |
 | GPU                  | No acceleration              | ❌    |
 | Camera               |                              | ❌    |
