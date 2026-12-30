@@ -4955,13 +4955,13 @@
 | Side Buttons         |                              | ✅    |
 | Proximity Sensor     |                              | ❌    |
 | Light Sensor         |                              | ❌    |
-| Accelerometer Sensor |                              | ❌    |
+| Accelerometer Sensor | Native auto-rotation and rotation lock (SapphireMotion 0.2) | ✅    |
 | Compass Sensor       |                              | ❌    |
 | Gyroscope Sensor     |                              | ❌    |
 | Fingerprint Sensor   |                              | ❌    |
 | NFC Sensor           |                              | ❌    |
 | Temperature Sensor   |                              | ❌    |
-| Battery              | SapphireQG, icon issue       | ⚠️    |
+| Battery              | Percentage and charging icon (SapphireQG) | ✅    |
 | USB Host Mode        |                              | ❌    |
 | USB Device Mode      |                              | ❌    |
 | USB Power Delivery   |                              | ❌    |
@@ -4969,14 +4969,16 @@
 | WLAN                 | TopazWifi                    | ✅    |
 | CPU                  |                              | ✅    |
 | Touchscreen          | TopazTouch                   | ✅    |
-| Bluetooth            | A2DP stereo, HID, autostart (SapphireBt 0.13) | ✅    |
+| Bluetooth            | A2DP stereo, HID, autostart and Windows Settings (SapphireBt 0.13) | ✅    |
 | GPS                  |                              | ❌    |
-| Speakers             | Stereo (SapphireSpeaker 0.7) | ✅    |
-| Microphone           |                              | ❌    |
+| Speakers             | Stereo (SapphireSpeaker 0.10) | ✅    |
+| Microphone           | Built-in, 48 kHz mono (SapphireSpeaker 0.10) | ✅    |
 | GPU                  | No acceleration              | ❌    |
 | Camera               |                              | ❌    |
 | Mobile Data          | Modem staged, not tested     | ❌    |
-| Display              |                              | ✅    |
+| Display              | Internal panel with brightness control (SapphirePanel 0.2) | ✅    |
+| Quick Settings       | Brightness, volume, Bluetooth, airplane mode and rotation lock | ✅    |
+| Touch Keyboard       | TextInputHost                | ✅    |
 | Vibration            |                              | ❌    |
 
 </td><td>
