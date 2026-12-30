@@ -4977,8 +4977,6 @@
 | Camera               |                              | ❌    |
 | Mobile Data          | Modem staged, not tested     | ❌    |
 | Display              | Internal panel with brightness control (SapphirePanel 0.2) | ✅    |
-| Quick Settings       | Brightness, volume, Bluetooth, airplane mode and rotation lock | ✅    |
-| Touch Keyboard       | TextInputHost                | ✅    |
 | Vibration            |                              | ❌    |
 
 </td><td>
