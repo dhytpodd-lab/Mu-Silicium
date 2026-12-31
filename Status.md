@@ -4973,8 +4973,8 @@
 | GPS                  |                              | ❌    |
 | Speakers             | Stereo (SapphireSpeaker 0.10) | ✅    |
 | Microphone           | Built-in, 48 kHz mono (SapphireSpeaker 0.10) | ✅    |
-| GPU                  | No acceleration              | ❌    |
-| Camera               |                              | ❌    |
+| GPU                  | Experimental SapphireDesktop 0.12 (GPU3): Adreno 610, WDDM 2.0, ARM64 D3D11, DWM, 120 Hz and 600 MHz verified. Edge still uses software rendering; GPU usage and memory counters are incomplete. | ⚠️    |
+| Camera               | N7Camera 0.1 ARM64 AVStream prototype: S5KHM6 rear, OV16A1Q or GC16B3C front. Sensor IDs, capture, flash and Windows Camera/browser compatibility pending on-device tests. | ❔    |
 | Mobile Data          | Modem staged, not tested     | ❌    |
 | Display              | Internal panel with brightness control (SapphirePanel 0.2) | ✅    |
 | Vibration            |                              | ❌    |
