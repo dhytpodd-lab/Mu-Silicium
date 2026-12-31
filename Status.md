@@ -4960,7 +4960,7 @@
 | Gyroscope Sensor     |                              | ❌    |
 | Fingerprint Sensor   |                              | ❌    |
 | NFC Sensor           |                              | ❌    |
-| Temperature Sensor   | SapphireTsens 0.2: all 16 SM6225 TSENS zones verified in Windows 11, including CPU and GPU, via WMI and direct readings. AIDA64 SensorPanel and Task Manager display pending verification. | ✅    |
+| Temperature Sensor   | SapphireTsens 0.2: all 16 SM6225 TSENS zones verified in Windows 11 via WMI and direct readings. CPU and GPU export to AIDA64 ImportValues verified. | ✅    |
 | Battery              | Percentage and charging icon (SapphireQG) | ✅    |
 | USB Host Mode        |                              | ❌    |
 | USB Device Mode      |                              | ❌    |
@@ -4973,7 +4973,7 @@
 | GPS                  |                              | ❌    |
 | Speakers             | Stereo (SapphireSpeaker 0.10) | ✅    |
 | Microphone           | Built-in, 48 kHz mono (SapphireSpeaker 0.10) | ✅    |
-| GPU                  | Experimental SapphireDesktop 0.12 (GPU3): Adreno 610, WDDM 2.0, ARM64 D3D11, DWM, 120 Hz and 600 MHz verified. Edge still uses software rendering; GPU usage and memory counters are incomplete. | ⚠️    |
+| GPU                  | Experimental SapphireDesktop 0.16 (GPU3): Adreno 610, WDDM 2.0, ARM64 D3D11, DWM, 120 Hz. Task Manager shows GPU temperature; D3DKMT reported 1025 MHz. Edge still uses software rendering; GPU usage and memory counters are incomplete. | ⚠️    |
 | Camera               | N7Camera 0.8: GC16B3C front and S5KHM6 rear live in Edge. Media Foundation 1080p test: 30.11/29.99 fps (front/rear). Web recording drops frames. Windows Camera reports PageOpenFailed; D3D11 video device creation fails (0x887A0004). Flash unverified. | ⚠️    |
 | Mobile Data          | Modem staged, not tested     | ❌    |
 | Display              | Internal panel with brightness control (SapphirePanel 0.2) | ✅    |
