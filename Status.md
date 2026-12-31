@@ -4974,7 +4974,7 @@
 | Speakers             | Stereo (SapphireSpeaker 0.10) | ✅    |
 | Microphone           | Built-in, 48 kHz mono (SapphireSpeaker 0.10) | ✅    |
 | GPU                  | Experimental SapphireDesktop 0.12 (GPU3): Adreno 610, WDDM 2.0, ARM64 D3D11, DWM, 120 Hz and 600 MHz verified. Edge still uses software rendering; GPU usage and memory counters are incomplete. | ⚠️    |
-| Camera               | N7Camera 0.2 (ARM64 AVStream): S5KHM6 rear (4000x3000) and GC16B3C front (2304x1728) detected. Clean RAW10 at CSI receiver on tested unit. DMA setup failed before Media Foundation received samples; flash unverified. | ❌    |
+| Camera               | N7Camera 0.3: clean RAW10 at CSI from S5KHM6 rear and GC16B3C front. Rear DMA and NV12 conversion reached AVStream (63 buffers); Media Foundation test timed out and DMA teardown failed. App capture and flash unverified. | ❌    |
 | Mobile Data          | Modem staged, not tested     | ❌    |
 | Display              | Internal panel with brightness control (SapphirePanel 0.2) | ✅    |
 | Vibration            |                              | ❌    |
