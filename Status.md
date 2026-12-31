@@ -4960,7 +4960,7 @@
 | Gyroscope Sensor     |                              | ❌    |
 | Fingerprint Sensor   |                              | ❌    |
 | NFC Sensor           |                              | ❌    |
-| Temperature Sensor   | SM6225 TSENS 2.4: all 16 channels readable in recovery. Windows 0.1 installed but returned no valid samples. Updated first-round check in SapphireTsens 0.2 and SapphireDesktop 0.16 pending Windows tests. | ❔    |
+| Temperature Sensor   | SapphireTsens 0.2: all 16 SM6225 TSENS zones verified in Windows 11, including CPU and GPU, via WMI and direct readings. AIDA64 SensorPanel and Task Manager display pending verification. | ✅    |
 | Battery              | Percentage and charging icon (SapphireQG) | ✅    |
 | USB Host Mode        |                              | ❌    |
 | USB Device Mode      |                              | ❌    |
