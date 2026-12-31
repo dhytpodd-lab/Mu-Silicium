@@ -4974,7 +4974,7 @@
 | Speakers             | Stereo (SapphireSpeaker 0.10) | ✅    |
 | Microphone           | Built-in, 48 kHz mono (SapphireSpeaker 0.10) | ✅    |
 | GPU                  | Experimental SapphireDesktop 0.12 (GPU3): Adreno 610, WDDM 2.0, ARM64 D3D11, DWM, 120 Hz and 600 MHz verified. Edge still uses software rendering; GPU usage and memory counters are incomplete. | ⚠️    |
-| Camera               | N7Camera 0.7: GC16B3C front and S5KHM6 rear live in Edge. Front colours corrected; browser reports about 30 fps at 720p and 15 fps at 1080p. Rear focus needs tuning. Windows Camera reports PageOpenFailed; recording and flash unverified. | ⚠️    |
+| Camera               | N7Camera 0.7: GC16B3C front and S5KHM6 rear live in Edge. Media Foundation 720p test: 30.12/30.01 fps (front/rear); 1080p capped at 15 fps. Windows Camera reports PageOpenFailed. D3D11 video device creation fails (0x887A0004); recording and flash unverified. | ⚠️    |
 | Mobile Data          | Modem staged, not tested     | ❌    |
 | Display              | Internal panel with brightness control (SapphirePanel 0.2) | ✅    |
 | Vibration            |                              | ❌    |
