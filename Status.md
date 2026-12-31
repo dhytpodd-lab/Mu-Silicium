@@ -4974,7 +4974,7 @@
 | Speakers             | Stereo (SapphireSpeaker 0.10) | ✅    |
 | Microphone           | Built-in, 48 kHz mono (SapphireSpeaker 0.10) | ✅    |
 | GPU                  | Experimental SapphireDesktop 0.12 (GPU3): Adreno 610, WDDM 2.0, ARM64 D3D11, DWM, 120 Hz and 600 MHz verified. Edge still uses software rendering; GPU usage and memory counters are incomplete. | ⚠️    |
-| Camera               | N7Camera: S5KHM6 rear (0.3) and GC16B3C front (0.4) reached AVStream with NV12 buffers in separate tests. Media Foundation timed out; DMA teardown blocked switching. App capture and flash unverified. | ❌    |
+| Camera               | N7Camera 0.5: Media Foundation received five 1280x720 NV12 frames each from GC16B3C front and S5KHM6 rear in one run. DMA released after both streams. Near-black samples; image quality, Windows Camera, browser capture and flash unverified. | ⚠️    |
 | Mobile Data          | Modem staged, not tested     | ❌    |
 | Display              | Internal panel with brightness control (SapphirePanel 0.2) | ✅    |
 | Vibration            |                              | ❌    |
