@@ -4960,7 +4960,7 @@
 | Gyroscope Sensor     |                              | ❌    |
 | Fingerprint Sensor   |                              | ❌    |
 | NFC Sensor           |                              | ❌    |
-| Temperature Sensor   |                              | ❌    |
+| Temperature Sensor   | SM6225 TSENS 2.4: GPU sensor verified in recovery. SapphireTsens 0.1 (16 channels, WMI and AIDA64 SensorPanel export) and SapphireDesktop 0.15 GPU telemetry pending Windows validation. | ❔    |
 | Battery              | Percentage and charging icon (SapphireQG) | ✅    |
 | USB Host Mode        |                              | ❌    |
 | USB Device Mode      |                              | ❌    |
